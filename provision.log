@@ -1,0 +1,124 @@
+2026-02-08 12:11:12,759 - __main__ - ERROR - Error creating bucket: An error occurred (InvalidLocationConstraint) when calling the CreateBucket operation: The specified location-constraint is not valid
+2026-02-08 12:13:16,996 - __main__ - ERROR - Error creating bucket: An error occurred (InvalidLocationConstraint) when calling the CreateBucket operation: The specified location-constraint is not valid
+2026-02-08 12:16:31,694 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 12:20:06,141 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:28:36,826 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:28:37,307 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:29:12,622 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:29:12,849 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:31:44,549 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:31:44,793 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:31:45,107 - __main__ - INFO - Created IAM role: EC2-S3-Instance-Role
+2026-02-08 14:31:45,271 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 14:32:14,120 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:32:14,353 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:32:14,505 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 14:32:14,701 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 14:32:14,828 - __main__ - ERROR - Error creating instance profile: Parameter validation failed:
+Missing required parameter in input: "RoleName"
+Unknown parameter in input: "role_name", must be one of: InstanceProfileName, RoleName
+2026-02-08 14:32:14,828 - __main__ - INFO - Waiting 10 seconds for IAM resources to propagate...
+2026-02-08 14:32:59,375 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:32:59,591 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:32:59,979 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 14:33:00,176 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 14:38:00,269 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:38:00,462 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:38:00,605 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 14:38:03,858 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 14:38:04,100 - __main__ - INFO - Waiting 10 seconds for IAM resources to propagate...
+2026-02-08 14:38:14,840 - __main__ - ERROR - Error launching instance: An error occurred (InvalidKeyPair.NotFound) when calling the RunInstances operation: The key pair 'ds5229_1.pem' does not exist
+2026-02-08 14:38:16,367 - __main__ - ERROR - Error associating Elastic IP: Parameter validation failed:
+Invalid type for parameter InstanceId, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2026-02-08 14:38:16,367 - __main__ - INFO - Infrastructure provisioning complete!
+2026-02-08 14:38:16,367 - __main__ - INFO - Your instance is accessible at: 34.237.173.198
+2026-02-08 14:38:16,372 - __main__ - INFO - S3 bucket created: vxx4kn-aws-boto3-lab
+2026-02-08 14:56:09,886 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 14:56:10,301 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 14:56:10,496 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 14:56:10,726 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:07:46,088 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 15:07:46,415 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:07:46,676 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 15:07:46,918 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:29:52,075 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 15:29:52,506 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:29:52,743 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 15:29:52,970 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:46:28,663 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 15:46:28,949 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:46:29,180 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 15:46:29,386 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:46:29,518 - __main__ - INFO - Instance Profile EC2-S3-Instance-Profile already exists.
+2026-02-08 15:46:29,584 - __main__ - INFO - Role EC2-S3-Instance-Role is already attached to the profile.
+2026-02-08 15:46:39,659 - __main__ - INFO - Waiting 10 seconds for IAM resources to propagate...
+2026-02-08 15:46:50,289 - __main__ - ERROR - Error launching instance: An error occurred (InvalidKeyPair.NotFound) when calling the RunInstances operation: The key pair 'ds5229_1.pem' does not exist
+2026-02-08 15:46:51,878 - __main__ - ERROR - Error associating Elastic IP: Parameter validation failed:
+Invalid type for parameter InstanceId, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2026-02-08 15:46:51,878 - __main__ - INFO - Infrastructure provisioning complete!
+2026-02-08 15:46:51,878 - __main__ - INFO - Your instance is accessible at: 54.204.28.142
+2026-02-08 15:46:51,878 - __main__ - INFO - S3 bucket created: vxx4kn-aws-boto3-lab
+2026-02-08 15:47:21,349 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:47:21,490 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 15:47:21,649 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:47:21,877 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 15:47:22,093 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:50:42,079 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 15:50:42,320 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:50:42,547 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 15:50:42,778 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:50:42,904 - __main__ - INFO - Instance Profile EC2-S3-Instance-Profile already exists.
+2026-02-08 15:50:42,976 - __main__ - INFO - Role EC2-S3-Instance-Role is already attached to the profile.
+2026-02-08 15:50:53,039 - __main__ - INFO - Waiting 10 seconds for IAM resources to propagate...
+2026-02-08 15:51:03,872 - __main__ - ERROR - Error launching instance: An error occurred (InvalidParameterCombination) when calling the RunInstances operation: The specified instance type is not eligible for Free Tier. For a list of Free Tier instance types, run 'describe-instance-types' with the filter 'free-tier-eligible=true'.
+2026-02-08 15:51:05,508 - __main__ - ERROR - Error associating Elastic IP: Parameter validation failed:
+Invalid type for parameter InstanceId, value: None, type: <class 'NoneType'>, valid types: <class 'str'>
+2026-02-08 15:51:05,508 - __main__ - INFO - Infrastructure provisioning complete!
+2026-02-08 15:51:05,508 - __main__ - INFO - Your instance is accessible at: 54.167.210.146
+2026-02-08 15:51:05,508 - __main__ - INFO - S3 bucket created: vxx4kn-aws-boto3-lab
+2026-02-08 15:52:49,063 - __main__ - INFO - Starting infrastructure provisioning...
+2026-02-08 15:52:49,354 - __main__ - INFO - Successfully created bucket: vxx4kn-aws-boto3-lab
+2026-02-08 15:52:49,576 - __main__ - WARNING - Role EC2-S3-Instance-Role already exists
+2026-02-08 15:52:49,791 - __main__ - INFO - Attached S3 policy to role EC2-S3-Instance-Role
+2026-02-08 15:52:49,936 - __main__ - INFO - Instance Profile EC2-S3-Instance-Profile already exists.
+2026-02-08 15:52:50,019 - __main__ - INFO - Role EC2-S3-Instance-Role is already attached to the profile.
+2026-02-08 15:53:00,081 - __main__ - INFO - Waiting 10 seconds for IAM resources to propagate...
+2026-02-08 15:53:11,973 - __main__ - INFO - Launched instance: i-09050c800cd97d3e8
+2026-02-08 15:53:30,469 - __main__ - INFO - Infrastructure provisioning complete!
+2026-02-08 15:53:30,471 - __main__ - INFO - Your instance is accessible at: 54.208.114.22
+2026-02-08 15:53:30,473 - __main__ - INFO - S3 bucket created: vxx4kn-aws-boto3-lab
+2026-02-08 16:22:24,780 - __main__ - INFO - Deleted S3 bucket: vxx4kn-aws-boto3-lab
+2026-02-08 16:22:25,015 - __main__ - INFO - Removed role EC2-S3-Instance-Role from instance profile EC2-S3-Instance-Profile
+2026-02-08 16:22:25,132 - __main__ - INFO - Deleted instance profile: EC2-S3-Instance-Profile
+2026-02-08 16:22:25,278 - __main__ - ERROR - Error deleting IAM role EC2-S3-Instance-Role: An error occurred (DeleteConflict) when calling the DeleteRole operation: Cannot delete entity, must delete policies first.
+2026-02-08 16:23:38,442 - __main__ - ERROR - Error deleting bucket vxx4kn-aws-boto3-lab: An error occurred (NoSuchBucket) when calling the DeleteBucket operation: The specified bucket does not exist
+2026-02-08 16:23:38,624 - __main__ - ERROR - Error deleting instance profile EC2-S3-Instance-Profile: An error occurred (NoSuchEntity) when calling the DeleteInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:23:38,676 - __main__ - ERROR - Error removing role from instance profile: An error occurred (NoSuchEntity) when calling the RemoveRoleFromInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:23:38,773 - __main__ - ERROR - Error deleting IAM role EC2-S3-Instance-Role: An error occurred (DeleteConflict) when calling the DeleteRole operation: Cannot delete entity, must delete policies first.
+2026-02-08 16:25:34,993 - __main__ - ERROR - Error deleting bucket vxx4kn-aws-boto3-lab: An error occurred (NoSuchBucket) when calling the DeleteBucket operation: The specified bucket does not exist
+2026-02-08 16:25:35,209 - __main__ - ERROR - Error deleting instance profile EC2-S3-Instance-Profile: An error occurred (NoSuchEntity) when calling the DeleteInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:25:35,267 - __main__ - INFO - Deleted inline policy from role EC2-S3-Instance-Role
+2026-02-08 16:25:35,309 - __main__ - ERROR - Error removing role from instance profile: An error occurred (NoSuchEntity) when calling the RemoveRoleFromInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:25:35,403 - __main__ - INFO - Deleted IAM role: EC2-S3-Instance-Role
+2026-02-08 16:28:43,443 - __main__ - ERROR - Error deleting bucket vxx4kn-aws-boto3-lab: An error occurred (NoSuchBucket) when calling the DeleteBucket operation: The specified bucket does not exist
+2026-02-08 16:28:43,661 - __main__ - ERROR - Error deleting instance profile EC2-S3-Instance-Profile: An error occurred (NoSuchEntity) when calling the DeleteInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:28:43,713 - __main__ - ERROR - Error deleting inline policy from role EC2-S3-Instance-Role: An error occurred (NoSuchEntity) when calling the DeleteRolePolicy operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:28:43,745 - __main__ - ERROR - Error removing role from instance profile: An error occurred (NoSuchEntity) when calling the RemoveRoleFromInstanceProfile operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:28:43,776 - __main__ - ERROR - Error deleting IAM role EC2-S3-Instance-Role: An error occurred (NoSuchEntity) when calling the DeleteRole operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:28:44,322 - __main__ - ERROR - Error launching instance: An error occurred (InvalidParameterValue) when calling the RunInstances operation: Value (EC2-S3-Instance-Profile) for parameter iamInstanceProfile.name is invalid. Invalid IAM Instance Profile name
+2026-02-08 16:28:44,327 - __main__ - INFO - No instances found to terminate.
+2026-02-08 16:31:28,506 - __main__ - ERROR - Error deleting bucket vxx4kn-aws-boto3-lab: An error occurred (NoSuchBucket) when calling the DeleteBucket operation: The specified bucket does not exist
+2026-02-08 16:31:28,703 - __main__ - ERROR - Error deleting instance profile EC2-S3-Instance-Profile: An error occurred (NoSuchEntity) when calling the DeleteInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:31:28,763 - __main__ - ERROR - Error deleting inline policy from role EC2-S3-Instance-Role: An error occurred (NoSuchEntity) when calling the DeleteRolePolicy operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:31:28,809 - __main__ - ERROR - Error removing role from instance profile: An error occurred (NoSuchEntity) when calling the RemoveRoleFromInstanceProfile operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:31:28,863 - __main__ - ERROR - Error deleting IAM role EC2-S3-Instance-Role: An error occurred (NoSuchEntity) when calling the DeleteRole operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:31:29,260 - __main__ - ERROR - Error launching instance: An error occurred (InvalidParameterValue) when calling the RunInstances operation: Value (EC2-S3-Instance-Profile) for parameter iamInstanceProfile.name is invalid. Invalid IAM Instance Profile name
+2026-02-08 16:31:29,267 - __main__ - INFO - No instances found to terminate.
+2026-02-08 16:31:31,531 - __main__ - INFO - Released Elastic IP: 98.90.156.232
+2026-02-08 16:39:20,895 - __main__ - ERROR - Error deleting bucket vxx4kn-aws-boto3-lab: An error occurred (NoSuchBucket) when calling the DeleteBucket operation: The specified bucket does not exist
+2026-02-08 16:39:21,048 - __main__ - ERROR - Error deleting instance profile EC2-S3-Instance-Profile: An error occurred (NoSuchEntity) when calling the DeleteInstanceProfile operation: Instance Profile EC2-S3-Instance-Profile cannot be found.
+2026-02-08 16:39:21,117 - __main__ - ERROR - Error deleting inline policy from role EC2-S3-Instance-Role: An error occurred (NoSuchEntity) when calling the DeleteRolePolicy operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:39:21,161 - __main__ - ERROR - Error removing role from instance profile: An error occurred (NoSuchEntity) when calling the RemoveRoleFromInstanceProfile operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:39:21,209 - __main__ - ERROR - Error deleting IAM role EC2-S3-Instance-Role: An error occurred (NoSuchEntity) when calling the DeleteRole operation: The role with name EC2-S3-Instance-Role cannot be found.
+2026-02-08 16:39:22,017 - __main__ - INFO - Terminated instances: ['i-09050c800cd97d3e8']
+2026-02-08 16:39:24,063 - __main__ - INFO - Released Elastic IP: 3.95.36.190
